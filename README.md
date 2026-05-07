@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Romisaa Ahmed 👋
+Data Analyst | DEPI – Digital Egypt Pioneers
 
-<!--
-**Romisaahmed/Romisaahmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Passionate about transforming data into insights using 
+Excel, SQL, Python and Power BI.
 
-Here are some ideas to get you started:
+## Skills
+- Excel | Pivot Tables | Charts
+- SQL
+- Power BI | Tableau
+- Python | Pandas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Energy Consumption Analysis](https://github.com/Romisaahmed/Energy-Consumption-Analysis)
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/romisaa-ahmed-/)
+- [Portfolio](https://Romisaahmed.github.io)
